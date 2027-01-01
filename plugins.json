@@ -1,0 +1,62 @@
+[
+    {
+        "url": "https://raw.githubusercontent.com/VarunKd-cypher/uncutmaza-cloudstream/builds/AnimeIdHentai.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "AnimeIdHentai",
+        "internalName": "AnimeIdHentai",
+        "authors": [
+            "Custom"
+        ],
+        "description": "AnimeIDHentai - Watch HD Hentai Online",
+        "fileSize": 12508,
+        "repositoryUrl": "https://github.com/VarunKd-cypher/uncutmaza-cloudstream",
+        "language": "en",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=animeidhentai.com&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-caf328354a6e85c8a359c4196dcd3038ba0263ba32747ee077ad787621c0689b"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/VarunKd-cypher/uncutmaza-cloudstream/builds/UncutMazaYou.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "UncutMazaYou",
+        "internalName": "UncutMazaYou",
+        "authors": [
+            "Custom"
+        ],
+        "description": "UncutMaza (.you) Hindi Adult Web Series",
+        "fileSize": 11745,
+        "repositoryUrl": "https://github.com/VarunKd-cypher/uncutmaza-cloudstream",
+        "language": "hi",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=uncutmaza.you&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-f371b7c7fe0db3b46b6ce642d195ae9becb9f0c487060c8e2db550a714809bf4"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/VarunKd-cypher/uncutmaza-cloudstream/builds/ZMaal.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "ZMaal",
+        "internalName": "ZMaal",
+        "authors": [
+            "Custom"
+        ],
+        "description": "ZMaal (.net) Desi Hot Web Series",
+        "fileSize": 11464,
+        "repositoryUrl": "https://github.com/VarunKd-cypher/uncutmaza-cloudstream",
+        "language": "hi",
+        "tvTypes": [
+            "NSFW"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=zmaal.net&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-9f0b12bf2413316b811c29e1165e12bf859b0e286f7d64b1fd5ae72fdc0e8010"
+    }
+]
