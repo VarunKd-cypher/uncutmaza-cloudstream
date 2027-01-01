@@ -17,7 +17,11 @@ class ZMaal : MainAPI() {
 
     override val mainPage = mainPageOf(
         "${mainUrl}/latest/page/" to "Latest",
-        "${mainUrl}/web-series/page/" to "Web Series",
+        "${mainUrl}/ott/ullu/page/" to "ULLU",
+        "${mainUrl}/ott/uncut/page/" to "Uncut",
+        "${mainUrl}/ott/primeplay/page/" to "PrimePlay",
+        "${mainUrl}/ott/atrangii/page/" to "Atrangii",
+        "${mainUrl}/ott/jugnu/page/" to "Jugnu",
     )
 
     override suspend fun getMainPage(page: Int, request: MainPageRequest): HomePageResponse {
