@@ -1,0 +1,8 @@
+{
+  "name": "UncutMazaYou Repo",
+  "description": "Custom CloudStream Extension Repository",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/VarunKd-cypher/uncutmaza-cloudstream/builds/plugins.json"
+  ]
+}
