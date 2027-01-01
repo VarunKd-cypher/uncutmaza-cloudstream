@@ -3,6 +3,6 @@
   "description": "Custom CloudStream Extension Repository",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/VarunKd-cypher/uncutmaza-cloudstream/refs/heads/builds/plugins.json"
+    "https://raw.githubusercontent.com/VarunKd-cypher/uncutmaza-cloudstream/refs/heads/builds/plugins.json?v=3"
   ]
 }
